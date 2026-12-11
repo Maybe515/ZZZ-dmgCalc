@@ -1,0 +1,123 @@
+:root {
+  /* Colors */
+  --color-bg: #1f1f1f;
+  --color-fg: #e7e9f5;
+  --color-muted: #a6accd;
+  --color-bg-rgb: rgba(31, 31, 31, 0.8);
+
+  /* Body */
+  --color-body-bg: #020202;
+
+  /* Borders */
+  --color-border-default: #464646;
+  --color-border-strong: #606060;
+  
+  /* States */
+  --color-ok: #7ee081;
+  --color-warn: #ffd166;
+  --color-hover-bg: rgba(255, 255, 255, 0.1);
+  
+  /* Surfaces */
+  --color-card-bg: #101010;
+  --color-card-bg-hover: #202020;
+  --color-card-heading: #f5e642;
+  --color-input-bg: #1b1b1b;
+  
+  /* Links */
+  --color-link: #1073ff;
+  --color-link-hover: #6aa8ff;
+  
+  /* Mode toggle */
+  --color-mode-bg: #000;
+  --color-mode-fg: #aaa;
+  --color-mode-active-bg: #e0e000;
+  --color-mode-active-fg: #000;
+  
+  /* Fields */
+  --color-field-bg: rgba(255, 255, 255, 0.06);
+  --color-field-border: #444;
+  --color-field-hover-bg: rgba(255, 255, 255, 0.10);
+  --color-field-hover-border: #666;
+  --color-field-focus-ring: #88c0d0;
+
+  /* Icons */
+  --color-icon-bg: #444444;
+  --color-icon-hover-bg: #777;
+
+  /* Custom Select */
+  --color-scrollbar-thumb: #f5e642;
+  --color-scrollbar-thumb-hover: #f5ce42;
+
+  /* Details */
+  --color-details-bg: #f5e642;
+  --color-details-arrow: #1a1a1a;
+
+  /* Result */
+  --color-result-fixed-bg: rgba(20, 20, 20, 0.6);
+
+  /* Strap */
+  --color-strap-outline: #f5e642;
+
+  /* Spacing */
+  --space-xs: .25rem;
+  --space-sm: .5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+
+  /* Radius */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+  
+  /* Shadows */
+  --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.15);
+  --shadow-md: 0 8px 30px rgba(0, 0, 0, 0.3);
+}
+
+* { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  position: relative;
+  margin: 0;
+  min-height: 100vh;
+  min-width: 340px;
+  padding-top: 1.25rem;
+  color: var(--color-fg);
+  background: var(--color-body-bg);
+  font-family: ui-sans-serif, system-ui, Segoe UI, Roboto, Helvetica, Arial;
+  cursor: url("../../../public/images/commons/cursor-pointer.png") 4 4, auto;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed; /* 画面に固定 */
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-image: url("../../../public/images/commons/bg-pages.png");
+  background-position: top center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.container {
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.beta {
+  display: none;
+}
+
+.beta-mode .beta {
+  display: block;
+}

@@ -1,0 +1,55 @@
+.result {
+  margin-top: 1.25rem;
+}
+
+.result_grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .75rem;
+}
+
+[data-mode="mode-anomaly"] .result_grid {
+  justify-content: flex-start;
+}
+
+.result_card {
+  position: relative;
+  flex: 1 1 220px;
+  background: var(--color-card-bg);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+  padding: .9rem;
+  transition: border 0.2s;
+}
+
+.result_card:hover {
+  border: 1px solid var(--color-warn);
+}
+
+.result_card:hover .copy-icon {
+  opacity: 1;
+}
+
+.result_label {
+  color: var(--color-muted);
+  font-size: clamp(.6rem, 4vw, .9rem);
+}
+
+.result_value {
+  font-size: clamp(1.5rem, 3.5vw, 1.6rem);
+  margin-top: .4rem;
+  color: var(--color-ok);
+}
+
+.copy-icon {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  height: 30px;
+  border: none;
+  background: transparent;
+  border-radius: var(--radius-md);
+  color: var(--color-fg);
+  cursor: pointer;
+}
